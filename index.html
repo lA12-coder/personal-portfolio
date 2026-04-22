@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lidet Admassu | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="dark-mode">
+    <!-- Scroll Progress Indicator -->
+    <div id="scroll-progress"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container">
+            <a href="#" class="logo"><span>[</span>Lidet Admassu<span>]</span></a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-extra">
+                <button id="theme-toggle" aria-label="Toggle Dark/Light Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-background">
+                <div class="gradient-sphere"></div>
+            </div>
+            <div class="container">
+                <div class="hero-content">
+                    <h2 class="reveal">Hello, I'm</h2>
+                    <h1 class="reveal">Lidet Admassu</h1>
+                    <h3 class="reveal"><span id="typing-text"></span><span class="cursor">|</span></h3>
+                    <p class="reveal">I am a Fullstack web developer and a Software Engineering student with a passion for creating beautiful, functional, and user-centered digital experiences.</p>
+                    <div class="hero-btns reveal">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-outline">Contact Me</a>
+                    </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-down">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <div class="container">
+                <h2 class="section-title reveal">About Me</h2>
+                <div class="about-grid">
+                    <div class="about-img reveal">
+                        <div class="img-wrapper">
+                            <img src="./img/Profile Photo.png" alt="Lidet Admassu">
+                        </div>
+                    </div>
+                    <div class="about-text reveal">
+                        <h3>Professional FullStack Web-Developer & Graphics Designer</h3>
+                        <p>I am a dedicated software developer with a strong passion for creating beautiful, functional, and user-centered digital experiences. With expertise in modern frontend frameworks and a keen eye for design, I strive to build applications that not only look great but also provide exceptional user experiences.</p>
+                        <p>Apart from my work as a software developer, I have a great passion for graphics designing. I design logos, YouTube thumbnails, book covers, and social media posts, combining creativity with technical skills to deliver visually appealing and effective designs.</p>
+                        <div class="about-info">
+                            <div class="info-item">
+                                <strong>Location:</strong> <span>Addis Ababa, Ethiopia</span>
+                            </div>
+                            <div class="info-item">
+                                <strong>Email:</strong> <span>lidetadmassu217@outlook.com</span>
+                            </div>
+                        </div>
+                        <a href="#" class="btn btn-primary">Download Resume <i class="fas fa-download"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <div class="container">
+                <h2 class="section-title reveal">My Skills</h2>
+                <div class="skills-container">
+                    <div class="skill-category reveal">
+                        <h3><i class="fas fa-code"></i> Frontend</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>HTML/CSS</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" style="width: 95%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>React</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" style="width: 90%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Tailwind CSS</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" style="width: 90%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill-category reveal">
+                        <h3><i class="fas fa-server"></i> Backend</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Django</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" style="width: 90%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>MySQL</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" style="width: 80%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Node.js</span>
+                                    <span>50%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" style="width: 50%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skill-category reveal">
+                        <h3><i class="fas fa-tools"></i> Design & Tools</h3>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>UI/UX Design (Figma)</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" style="width: 85%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Adobe Photoshop</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" style="width: 80%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Docker</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" style="width: 90%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div class="container">
+                <h2 class="section-title reveal">Featured Projects</h2>
+                <div class="filter-btns reveal">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="web">Web</button>
+                    <button class="filter-btn" data-filter="design">Design</button>
+                </div>
+                <div class="projects-grid reveal">
+                    <!-- Project 1 -->
+                    <div class="project-card" data-category="web">
+                        <div class="project-img">
+                            <img src="./img/beautyhouse.png" alt="Beauty House">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                                    <a href="#" title="GitHub Repo"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Beauty House Appointment System</h3>
+                            <p>A full-featured appointment management website for a women's beauty house.</p>
+                            <div class="tech-stack">
+                                <span>React</span>
+                                <span>Typescript</span>
+                                <span>Tailwind CSS</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="project-card" data-category="web">
+                        <div class="project-img">
+                            <img src="./img/image.png" alt="Fitness Website">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                                    <a href="#" title="GitHub Repo"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Fitness Website</h3>
+                            <p>A fitness or Gym website that promotes a fitness business and serves to attract more customers.</p>
+                            <div class="tech-stack">
+                                <span>React.js</span>
+                                <span>Tailwind CSS</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 3 -->
+                    <div class="project-card" data-category="web">
+                        <div class="project-img">
+                            <img src="./img/geezgeeks.png" alt="GeezGeeks">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                                    <a href="#" title="GitHub Repo"><i class="fab fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>GeezGeeks Tech Solution</h3>
+                            <p>A website for Ethiopian tech startUp named GeezGeeks that shows the services provided by the company.</p>
+                            <div class="tech-stack">
+                                <span>Next.js</span>
+                                <span>Tailwind CSS</span>
+                                <span>Node.js</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services section">
+            <div class="container">
+                <h2 class="section-title reveal">What I Do</h2>
+                <div class="services-grid">
+                    <div class="service-card reveal">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>Clean Code</h3>
+                        <p>Writing clean, maintainable code that follows best practices and industry standards.</p>
+                    </div>
+                    <div class="service-card reveal">
+                        <i class="fas fa-paint-brush"></i>
+                        <h3>Modern Design</h3>
+                        <p>Creating visually stunning interfaces with attention to detail and user experience.</p>
+                    </div>
+                    <div class="service-card reveal">
+                        <i class="fas fa-bolt"></i>
+                        <h3>Fast Performance</h3>
+                        <p>Optimizing for speed and efficiency to deliver lightning-fast digital experiences.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <h2 class="section-title reveal">Get In Touch</h2>
+                <div class="contact-container">
+                    <div class="contact-info reveal">
+                        <h3>Let's talk about your project</h3>
+                        <p>Have a project in mind or want to collaborate? Feel free to reach out! I'm currently available for freelance work or full-time positions.</p>
+                        <div class="contact-details">
+                            <div class="detail-item">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <h4>Email</h4>
+                                    <p>lidetadmassu217@outlook.com</p>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-phone"></i>
+                                <div>
+                                    <h4>Phone</h4>
+                                    <p>+251-931460438</p>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <h4>Location</h4>
+                                    <p>Addis Ababa, Ethiopia</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-github"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="contact-form-wrapper reveal">
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" placeholder="Your Name" required>
+                                <span class="error-msg">Please enter your name</span>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder="Your Email" required>
+                                <span class="error-msg">Please enter a valid email</span>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                                <span class="error-msg">Please enter your message</span>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+                            <div id="form-status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="#" class="logo"><span>[</span>Lidet Admassu<span>]</span></a>
+                </div>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <p class="copyright">&copy; 2026 Lidet Admassu. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" aria-label="Back to Top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
