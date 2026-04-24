@@ -92,7 +92,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // --- Typing Animation ---
     const typingText = document.getElementById('typing-text');
-    const roles = ['Full Stack Developer', 'Software Engineering Student', 'Graphics Designer', 'Problem Solver'];
+    const roles = ['Full Stack Developer', 'Graphics Designer'];
     let roleIndex = 0;
     let charIndex = 0;
     let isDeleting = false;
@@ -201,7 +201,7 @@ document.addEventListener('DOMContentLoaded', () => {
             
             // Simulate form submission
             setTimeout(() => {
-                formStatus.textContent = 'Message sent successfully! (Demo only)';
+                formStatus.textContent = 'Message sent successfully!';
                 formStatus.style.color = 'var(--secondary-color)';
                 contactForm.reset();
                 submitBtn.disabled = false;
